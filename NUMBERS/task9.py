@@ -1,0 +1,16 @@
+a=17
+b=5
+additionresult=a+b
+print(additionresult)
+subtractionresult=b-a
+print(subtractionresult)
+mutiplicationresult=b*a
+print(mutiplicationresult)
+divisionresult=b/a
+print(divisionresult)
+divisionresult2=b//a
+print(divisionresult2)
+reminderresult=b%a
+print(reminderresult)
+powerresult=a**b
+print(powerresult)
