@@ -15,13 +15,19 @@ print(word[0])
 print(word[3])
 print(word[-1])
 
-#task4 loops skipped
+# Task 4
+
+city = "Multan"
+
+for letter in city:
+    print(letter)
 
 #task5
 word1="Islamabad"
 word2="Minar e Pakistan"
 print(len(word1))
 print (len(word2))
+
 # task6 
 sentence="python is easy and fun"
 print("easy" in sentence)
